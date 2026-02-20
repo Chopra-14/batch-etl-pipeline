@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.env
+minio_data/
+airflow/logs/
+airflow/__pycache__/
+*.log
+.vscode/
+.idea/
